@@ -23,12 +23,15 @@ public class ThoughtTrailEntryController {
         thoughtTrailEntryService.createEntry(entry);
         return true;
     }
+
     @GetMapping("id/{userId}")
     public boolean getEntryById(@PathVariable ObjectId userId)
     {
         thoughtTrailEntryService.getById(userId);
         return true;
     }
+
+
     @DeleteMapping("id/{userId}")
     public boolean deleteEntryById(@PathVariable ObjectId userId)
     {
